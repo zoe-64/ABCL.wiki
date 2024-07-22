@@ -10,4 +10,3 @@ This addon adds:
 * Support for crafted items
 
 See each Wiki page for more information related to these topics.
-

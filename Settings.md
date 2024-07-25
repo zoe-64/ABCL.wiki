@@ -12,7 +12,7 @@ Soiling is also referred as 'pooping'
 Similar to wetting, to disable soiling you will have to set 'Soiling' to 'No'.
 
 ## Accidents outside diapers
-In the settings it is referred to 'Accidents' however it could be misinterpreted as enabling or disabling the addon. 
+In the settings it is referred to 'Clothing-Accidents'
 
 If this setting causes soiling and wetting to happen outside of the diaper; by changing the color of the clothes below the waist. It is effected by wetting chance and mess chance if wetting or messing are enabled.
 

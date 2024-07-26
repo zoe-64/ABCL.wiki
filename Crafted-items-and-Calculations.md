@@ -1,12 +1,12 @@
 # Crafted items
 Crafted items can manipulate ABCL values by using certain keywords. This feature is very experimental and untested, please report if you find any unexpected behaviours. Keywords can be viewed inside [dictionary.json](https://github.com/zoe-64/ABCL/blob/main/Data/dictionary.json) under "CraftingModifiers"
+You put the words inside the description of the crafted item to apply keywords.
 
 ### Diaper capacity: 
 * massive - 3
 * big - 2
 * large - 1
-
-Note currently it doesn't check if the keyword is on a diaper.
+Can only be applied to diapers.
 
 ### Mess chance modifiers: (additive) 
 * special laxative: 0.8
@@ -19,12 +19,15 @@ Note currently it doesn't check if the keyword is on a diaper.
 * special diuretic - 0.8
 * diuretic - 0.4
 * weak diuretic - 0.2
+Can be applied to any ABDL item. 
 
 ### Regression:
 * hypnotic - 5
-     
+Can be applied to any ABDL item.     
+
 ### Desperation:
 * hypnotic - 5
+Can be applied to any ABDL item. 
 
 # Calculations
 ### Regression 

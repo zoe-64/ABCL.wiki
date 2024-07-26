@@ -1,5 +1,6 @@
 # Crafted items
 Crafted items can manipulate ABCL values by using certain keywords. This feature is very experimental and untested, please report if you find any unexpected behaviours. Keywords can be viewed inside [dictionary.json](https://github.com/zoe-64/ABCL/blob/main/Data/dictionary.json) under "CraftingModifiers"
+
 You put the words inside the description of the crafted item to apply keywords.
 
 ### Diaper capacity: 
